@@ -1,0 +1,17 @@
+* text=auto
+*.cpp text
+*.h text
+*.hpp text
+*.c text
+*.md text
+*.txt text
+*.ps1 text
+*.mjs text
+*.json text
+*.png binary
+*.ico binary
+*.pdf binary
+*.epub binary
+*.dll binary
+*.lib binary
+*.tgz binary
